@@ -305,7 +305,10 @@ $> curl -X PUT -H "Content-Type: application/json" -d '{"name": "mysql8-eu"}' "h
 
 *   name: Cluster name. Identifier to elminate the cluster and any related metadata in the backend DB
 
-*   flag: Option to change the cluster. Options here
+*   flag: Option to change the cluster. Options:
+    *   Synced: Only replicas that are fully in sync with primary are candidates to an eventual promotion
+
+    *   Available: Any replica alive is a candidate to get promoted.
 
 ```json
 {
@@ -340,7 +343,9 @@ $> curl -X PUT -H "Content-Type: application/json" -d '{"name": "mysql8-eu", "fl
 
 *   name: Cluster name. Identifier to elminate the cluster and any related metadata in the backend DB
 
-*   flag: Option to change the access level for the primary. Options here
+*   flag: Option to change the access level for the primary. Options:
+    *   rw: Primary will be open to receive wrtie and read traffic.
+    *   w: Primary will be open to write traffic only.
 
 ```json
 {
