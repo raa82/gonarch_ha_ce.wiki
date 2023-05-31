@@ -70,7 +70,7 @@ Gonarch will install these 3 services:
 
 * Edit [gonarch.conf](https://github.com/raa82/gonarch_ha_ce/wiki/gonarch.conf) located at /etc and udpate accordingly.
 * Restart all the Gonarch services to ensure that the new configuration takes place
-* Add  a new cluster using the API
+* Add a new cluster using the [API](https://github.com/raa82/gonarch_ha_ce/wiki/API-documentation)
 * Now you should have 2 endpoints ready to be used: One for writes and one for reads.
 
 
