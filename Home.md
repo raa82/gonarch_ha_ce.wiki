@@ -27,7 +27,8 @@ Gonarch HA is released under GNU licensing and everything was developed in house
 
 ## Compatibility
 
-Gonarch HA has been tested so far in Ubuntu server 20 and 22 (Currently testign on Centos 7) and it's compatible with MySQL 5.7 and 8.0
+Gonarch HA has been tested so far in Ubuntu server 20 and 22 (Currently testign on Centos 7) and it's compatible with MySQL 5.7 and 8.0.
+Considering the different package version that this tool needs (such as Python 3.10) it's recommended to install Gonarch HA in a dedicated host.
 
 ## MySQL parameters setup
 
