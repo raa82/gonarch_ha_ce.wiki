@@ -21,7 +21,7 @@ The hierarchy in Gonarch is as follows: Workspace > Cluster > Node group > Node
 
 # Licensing
 
-Gonarch HA is released under GNU licensing and everything was developed in house except the load balancing layer that right now is relying on **HAProxy **(Open source too) but it will be replaced by a own built module at some point.
+Gonarch HA is released under GNU licensing and everything was developed in house except the load balancing layer that right now is relying on **HAProxy** (Open source too) but it will be replaced by a own built module at some point.
 
 # Installation and initial setup
 
