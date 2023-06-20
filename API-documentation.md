@@ -46,7 +46,7 @@ http://[GONARCH_SERVER]:2423/api/v1/[endpoint]
 
 *   3.- ERROR:  Node not reachable. Either the IP + port or the user + pass are not correct
 
-*   4.- ERROR: The node under primary is not a primary indeed.
+*   4.- ERROR: The node used is not the primary.
 
 **Example**:
 
