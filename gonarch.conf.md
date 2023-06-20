@@ -38,7 +38,7 @@ Gonarch relies in **/etc/gonarch.conf **to fetch basic information about the ser
 
 ### proxy
 
-*   **template\_path**: HAProxy.cfg template file built in Jinja. It's located by default in the same folder as Gonarch
+*   **template\_path**: HAProxy.cfg template file built in Jinja. It's located by default in the same folder as Gonarch (/opt/gonarch)
 
 *   **port**: Proxy port
 
