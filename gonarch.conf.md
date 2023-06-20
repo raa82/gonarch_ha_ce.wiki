@@ -1,4 +1,4 @@
-Gonarch relies in **/etc/gonarch.conf **to fetch basic information about the server where it's installed. Let's have a look to the options you can change here. It's important to keep in mind that any change in teh config file will require to restart the 3 Gonarch services.
+Gonarch relies in **/etc/gonarch.conf** to fetch basic information about the server where it's installed. Let's have a look to the options you can change here. It's important to keep in mind that any change in teh config file will require to restart the 3 Gonarch services.
 
 ### workspace
 
