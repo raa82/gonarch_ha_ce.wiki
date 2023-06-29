@@ -73,7 +73,7 @@ Gonarch will install these 3 services:
 * Restart all the Gonarch services to ensure that the new configuration takes place
 * Add a new cluster using the [API](https://github.com/raa82/gonarch_ha_ce/wiki/API-documentation)
 * Now you should have 2 endpoints ready to be used: One for writes and one for reads.
-* a pretty rudimentary script is in the gonarch folder called check_status.sh. This script shows the Gonarch services dnd HAproxy status. For example:
+* A pretty rudimentary, yet useful, script is in the gonarch folder called check_status.sh. This script shows the Gonarch services dnd HAproxy status. For example:
 
 ```bash
 Gonarch service check
