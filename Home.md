@@ -73,6 +73,26 @@ Gonarch will install these 3 services:
 * Restart all the Gonarch services to ensure that the new configuration takes place
 * Add a new cluster using the [API](https://github.com/raa82/gonarch_ha_ce/wiki/API-documentation)
 * Now you should have 2 endpoints ready to be used: One for writes and one for reads.
+* a pretty rudimentary script is in the gonarch folder called check_status.sh. This script shows the Gonarch services dnd HAproxy status. For example:
 
-
+```bash
+Gonarch service check
+Timestamp:  2023-06-29 10:13:57
+==========================
+gonarch-api: active
+gonarch-core: not reachable
+gonarch-check: active
+ 
+HAProxy load balancer layer
+==========================
+# pxname          svname           status
+mysql8-eu_reader  FRONTEND         OPEN
+mysql8-eu_reader  mysql-europe-03  no check
+mysql8-eu_reader  mysql-europe-02  no check
+mysql8-eu_reader  mysql-europe-01  no check
+mysql8-eu_reader  BACKEND          UP
+mysql8-eu_writer  FRONTEND         OPEN
+mysql8-eu_writer  mysql-europe-02  no check
+mysql8-eu_writer  BACKEND          UP
+```
 
