@@ -27,9 +27,10 @@ create table IF NOT EXISTS cluster (
     name text primary key,
     created_at datetime DEFAULT (datetime('now','localtime')),
     huser text, 
-	hpass text,
-	maint_mode int default 0,
-    promotion_rule text check(promotion_rule IN ('synced', 'available')) default ('synced')
+    hpass text,
+    maint_mode int default 0,
+    promotion_rule text check(promotion_rule IN ('synced', 'available')) default ('synced'),
+    proxy_max_allowed_lag int default (0)
 );
 ```
 
