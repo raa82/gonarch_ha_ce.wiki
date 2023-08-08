@@ -405,3 +405,37 @@ $> curl -X PUT -H "Content-Type: application/json" -d '{"name": "mysql8-eu", "fl
 $> curl -X PUT -H "Content-Type: application/json" -d '{"name": "mysql8-eu", "node_id": 3}' "http://127.0.0.1:2423/api/v1/cluster/node/remove"
 ```
 
+## Edit backup role
+
+**Description**: Mark any replica as backup. This will flag teh node as non promotable and will stop serving traffic. If you ran this call against a replica it will switch to backup. If the replica is already running as backup node it will switch back to replica role.
+
+**Endpoint**: /node/edit/role/backup
+
+**Method**: PUT
+
+**Parameters**:&#x20;
+
+*   name: Cluster name. Identifier to elminate the cluster and any related metadata in the backend DB
+
+*   node\_id: Unique identifier for the replica to change. You can take this value from the cluster/details API call.
+
+```json
+{
+  "name": "mysql8-eu",
+  "node_id": 3
+}
+```
+
+**Output**:
+
+*   0:.- OK: Replica role set to replica. From now on this replica can be promoted and will serve traffic as usual. / Replica role set to backup. From now on this replica cannot be promoted and won't serve any traffic
+
+*   1.- ERROR: The indicated cluster does not exists. Error in cluster name
+
+*   2.- ERROR: The indicated replica node does not exists or it's not a replica.
+
+**Example**:
+
+```shell
+$> curl -X PUT -H "Content-Type: application/json" -d '{"name": "mysql8-eu", "node_id": 3}' "http://127.0.0.1:2423/api/v1/node/edit/role/backup"
+```
