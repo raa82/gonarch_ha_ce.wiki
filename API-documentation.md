@@ -372,7 +372,7 @@ $> curl -X PUT -H "Content-Type: application/json" -d '{"name": "mysql8-eu", "fl
 
 ## Remove
 
-**Description**: Remove a given **replica **by Id. It doesn't work to remove a priamary/
+**Description**: Remove a given **replica** by Id. It doesn't work to remove a priamary/
 
 **Endpoint**: node/remove
 
