@@ -35,7 +35,7 @@ Considering the different package version that this tool needs (such as Python 3
 Ensure that you follow this configuration to ensure ACID compliance and data integrity during failovers
 
 ```sql
-sql_binlog = 1
+sync_binlog = 1
 
 report-host properly setup
 
