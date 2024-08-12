@@ -37,9 +37,9 @@ Ensure that you follow this configuration to ensure ACID compliance and data int
 ```sql
 sync_binlog = 1
 
-report-host properly setup
+report_host = hostname
 
-binlog-format = ROW
+binlog_format = ROW
 
 innodb_flush_log_at_trx_commit = 1
 ```
