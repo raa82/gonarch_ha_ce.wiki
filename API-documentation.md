@@ -118,7 +118,7 @@ $> curl -X PUT -H "Content-Type: application/json" -d '{"name": "mysql8-eu"}' "h
 **Example**:
 
 ```shell
-$> curl -X PUT -H "Content-Type: application/json" -d '{"name": "mysql8-eu"}' "http://127.0.0.1:2423/api/v1/cluster/primary"
+$> curl -X GET -H "Content-Type: application/json" -d '{"name": "mysql8-eu"}' "http://127.0.0.1:2423/api/v1/cluster/primary"
 ```
 
 ## List
@@ -155,7 +155,7 @@ $> curl -X PUT -H "Content-Type: application/json" -d '{"name": "mysql8-eu"}' "h
 **Example**:
 
 ```shell
-$> curl -X PUT -H "Content-Type: application/json" "http://127.0.0.1:2423/api/v1/cluster/list"
+$> curl -X GET -H "Content-Type: application/json" "http://127.0.0.1:2423/api/v1/cluster/list"
 ```
 
 ## Details
@@ -290,7 +290,7 @@ $> curl -X PUT -H "Content-Type: application/json" "http://127.0.0.1:2423/api/v1
 **Example**:
 
 ```shell
-$> curl -X PUT -H "Content-Type: application/json" -d '{"name": "mysql8-eu"}' "http://127.0.0.1:2423/api/v1/cluster/details"
+$> curl -X GET -H "Content-Type: application/json" -d '{"name": "mysql8-eu"}' "http://127.0.0.1:2423/api/v1/cluster/details"
 ```
 
 ## Edit promotion rule
